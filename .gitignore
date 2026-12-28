@@ -1,0 +1,5 @@
+*.csv
+.env*
+.ipynb_checkpoints/
+scatter.png
+.venv/
